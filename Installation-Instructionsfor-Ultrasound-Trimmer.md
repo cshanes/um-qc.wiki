@@ -6,4 +6,4 @@
   1. Navigate to the **plugins** folder in your ImageJ installation folder
   1. Copy the **Trim_Ultrasound.jar** file to your plugins folder.
   1. Copy or move **jpaul-x.x.x.jar** to the **plugins/jars** folder.
-  1. Open ImageJ and you should see the Trim Ultrasound plugin http://i52.tinypic.com/2a8eott.png
+  1. Open ImageJ and you should see the Trim Ultrasound plugin ![](http://i52.tinypic.com/2a8eott.png)
