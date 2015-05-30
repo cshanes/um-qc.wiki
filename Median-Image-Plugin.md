@@ -6,4 +6,4 @@ The Median Image is produced by taking the median of each pixel value in the ima
 
 **This plugin can take awhile to run, depending on how many frames are in your stack.  While the median is being calculated, you can monitor the progress in the ImageJ status bar:**
 
-http://um-qc.googlecode.com/files/MedianPlugin1.png
+![](http://um-qc.googlecode.com/files/MedianPlugin1.png)
