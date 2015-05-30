@@ -8,7 +8,7 @@ This wiki documents the excel files that are created when exporting a profile.
 
 When you export a profile to Excel and open it, it will look like this:
 
-http://um-qc.googlecode.com/files/ExcelScreenshot3.png
+![](http://um-qc.googlecode.com/files/ExcelScreenshot3.png)
 
 In the very first column on the left side are the values of each column of the profile.  To the right of that is the filename of the median image that the profile was produced from.  Below the filename are some statistics of the profile (MAD, Median, and MAD / Median).
 
@@ -18,7 +18,7 @@ It's important to note that some columns will only show up if the user enables a
 
 Additionally, there are columns that appear regardless of Dynamic Range and Number of Elements being present, but they still rely on the numbers in those cells.  For example, the "Area in elements/median" column will be present every time the user profile (even if they don't enter the Number of Elements before exporting the profile) but the value will read "0.00" and Excel will have warn the user know that the formula in the cell refers to a cell that is empty (the green corner in these cells):
 
-http://um-qc.googlecode.com/files/ExcelFormulaWarning.png
+![](http://um-qc.googlecode.com/files/ExcelFormulaWarning.png)
 
 Here's a list of columns that use formulas that reference another cell in the spreadsheet and which cell they reference:
 
@@ -40,6 +40,6 @@ Below the statistics are more detailed statistics on the dips that were selected
   - **Dip width percentage**: Is calculated as:{{{ dip.width / profile.width }}}
   - For an explanation of the rest of the columns, please see below
 
-http://um-qc.googlecode.com/files/excelEquations3.png
-http://um-qc.googlecode.com/files/ExcelEquations1.png
-http://um-qc.googlecode.com/files/ExcelEquations2.png
+![](http://um-qc.googlecode.com/files/excelEquations3.png)
+![](http://um-qc.googlecode.com/files/ExcelEquations1.png)
+![](http://um-qc.googlecode.com/files/ExcelEquations2.png)
